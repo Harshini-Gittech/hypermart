@@ -7,7 +7,7 @@ HyperMart is a full-stack, event-driven e-commerce platform combining an interac
 ## Product Showcase
 
 ### 1. Auto-Recommended Product Dashboard & 3D Studio
-Dynamic recommendations powered by wishlist, recently checked items, and live stock/location signals, paired with instant **3D** and **+ Cart** actions[cite: 18, 26].
+Dynamic recommendation powered by wishlist, recently checked items, and live stock/location signals, paired with instant **3D** and **+ Cart** actions[cite: 18, 26].
 
 ![Auto-Recommended Product Dashboard](public/screenshot/screenshot/autorecommendation.png)
 
