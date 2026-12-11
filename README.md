@@ -17,7 +17,7 @@ Sellers can list products and upload 6 product angles (Front, Back, Left, Right,
 ![HyperMart Seller Hub](public/screenshot/screenshot/sellerhub.png)
 
 ### 3. HyperBot AI (Voice + Multi-Turn RAG Store Guide)
-Voice-enabled (`en-IN`) and text shopping assistant with multi-turn memory, quick prompts, live stock/pricing answers, and clickable product jump-cards[cite: 28].
+Voice-enabled (`en-IN`) and text shopping assistant with multi-turn memory, quick prompt, live stock/pricing answers, and clickable product jump-cards[cite: 28].
 
 ![HyperBot AI Assistant](public/screenshot/screenshot/aibot.png)
 
