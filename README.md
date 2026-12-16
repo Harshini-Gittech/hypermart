@@ -7,12 +7,12 @@ HyperMart is a full-stack, event-driven e-commerce platform combining an interac
 ## Product Showcase
 
 ### 1. Auto-Recommended Product Dashboard & 3D Studio
-Dynamic recommendation powered by wishlist, recently checked items, and live stock/location signals, paired with instant **3D** and **+ Cart** actions[cite: 18, 26].
+Dynamic recommendation powered by wishlist, recently checked item, and live stock/location signals, paired with instant **3D** and **+ Cart** actions[cite: 18, 26].
 
 ![Auto-Recommended Product Dashboard](public/screenshot/screenshot/autorecommendation.png)
 
 ### 2. HyperMart Seller Hub (6-Side Upload & 3D Model Generation)
-Sellers can list products and upload 6 product angles (Front, Back, Left, Right, Top, Down/Bottom) to generate listing visuals and interactive 3D models[cite: 27].
+Sellers can list products and upload 6 product angles (Front, Back, Left, Right, Top, Down/Bottom) to generates listing visuals and interactive 3D models[cite: 27].
 
 ![HyperMart Seller Hub](public/screenshot/screenshot/sellerhub.png)
 
